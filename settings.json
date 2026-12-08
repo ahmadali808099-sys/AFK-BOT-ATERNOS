@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "FAKELAPATAOP2.aternos.me",
-    "port": 43833,
-    "version": "1.21.1"
+    "ip": "FAKELAPATA1.aternos.me",
+    "port": 26176,
+    "version": "1.21"
   },
   "position": {
     "enabled": true,
