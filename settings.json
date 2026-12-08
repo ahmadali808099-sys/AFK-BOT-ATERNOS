@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "horizon",
-    "password": "",
+    "username": "MrBGTzBot",
+    "password": "FAKELAPATAOP2.aternos.me",
     "type": "offline"
   },
   "server": {
-    "ip": "FAKELAPATA1.aternos.me",
-    "port": 26176,
+    "ip": "",
+    "port": 43833,
     "version": "1.21"
   },
   "position": {
