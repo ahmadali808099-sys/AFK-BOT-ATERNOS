@@ -2,11 +2,11 @@
   "name": "AFK Bot",
   "bot-account": {
     "username": "MrBGTzBot1",
-    "password": "FAKELAPATAOP2.aternos.me",
+    "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "",
+    "ip": "FAKELAPATAOP2.aternos.me",
     "port": 43833,
     "version": "1.21"
   },
